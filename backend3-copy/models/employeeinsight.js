@@ -1,12 +1,3 @@
-// module.exports = (sequelize, DataTypes) => {
-//   const EmployeeInsight = sequelize.define("EmployeeInsight", {
-//     id: { type: DataTypes.INTEGER, autoIncrement: true, primaryKey: true },
-//     insight: DataTypes.TEXT
-//   });
-//   return EmployeeInsight;
-// };
-
-
 module.exports = (sequelize, DataTypes) => {
   const EmployeeInsight = sequelize.define("EmployeeInsight", {
     id: { type: DataTypes.INTEGER, autoIncrement: true, primaryKey: true },

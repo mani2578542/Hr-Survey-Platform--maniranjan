@@ -1,13 +1,3 @@
-// module.exports = (sequelize, DataTypes) => {
-//   const GroupInsight = sequelize.define("GroupInsight", {
-//     id: { type: DataTypes.INTEGER, autoIncrement: true, primaryKey: true },
-//     groupId: { type: DataTypes.INTEGER, allowNull: false }, // <-- add this!
-//     insight: DataTypes.TEXT
-//   });
-//   return GroupInsight;
-// };
-
-// models/GroupInsight.js
 
 module.exports = (sequelize, DataTypes) => {
   const GroupInsight = sequelize.define("GroupInsight", {
